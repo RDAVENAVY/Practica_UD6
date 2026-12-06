@@ -1,5 +1,11 @@
 package com.ada.proyecto.service;
 
-public class TrabajadorService {
-    
+import com.ada.proyecto.entity.Trabajador;
+import java.util.Optional;
+
+public interface TrabajadorService {
+    Iterable<Trabajador> findAll();
+    Optional<Trabajador> findById(int id);
+    Trabajador save(Trabajador trabajador);
+    void deleteById(int id);
 }
